@@ -1,11 +1,107 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Login - Sistema de Acceso</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome (opcional, para iconos) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
-<body>
-    <h1>Entendiendo Ramas en Git ( Branch) </h1>
+<body class="bg-gradient-to-br from-blue-500 to-purple-600 min-h-screen flex items-center justify-center p-4">
+    
+    <div class="bg-white rounded-2xl shadow-2xl overflow-hidden w-full max-w-md">
+        <!-- Logo/Brand -->
+        <div class="bg-gradient-to-r from-blue-600 to-purple-600 px-6 py-8 text-center">
+            <div class="inline-block p-3 bg-white/20 rounded-full mb-4">
+                <i class="fas fa-laptop-code text-4xl text-white"></i>
+            </div>
+            <h2 class="text-3xl font-bold text-white">Bienvenido</h2>
+            <p class="text-blue-100 mt-2">Inicia sesión para continuar</p>
+        </div>
+        
+        <!-- Formulario de Login -->
+        <div class="px-8 py-8">
+            <form action="#" method="POST">
+                <!-- Campo Email -->
+                <div class="mb-6">
+                    <label for="email" class="block text-gray-700 text-sm font-semibold mb-2">
+                        <i class="fas fa-envelope mr-2 text-blue-500"></i>
+                        Correo Electrónico
+                    </label>
+                    <input type="email" 
+                           id="email" 
+                           name="email" 
+                           required
+                           class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition duration-200"
+                           placeholder="usuario@ejemplo.com">
+                </div>
+                
+                <!-- Campo Contraseña -->
+                <div class="mb-6">
+                    <label for="password" class="block text-gray-700 text-sm font-semibold mb-2">
+                        <i class="fas fa-lock mr-2 text-blue-500"></i>
+                        Contraseña
+                    </label>
+                    <input type="password" 
+                           id="password" 
+                           name="password" 
+                           required
+                           class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition duration-200"
+                           placeholder="••••••••">
+                </div>
+                
+                <!-- Opciones adicionales -->
+                <div class="flex items-center justify-between mb-8">
+                    <label class="flex items-center cursor-pointer">
+                        <input type="checkbox" class="form-checkbox h-4 w-4 text-blue-600 rounded border-gray-300 focus:ring-blue-500">
+                        <span class="ml-2 text-sm text-gray-600">Recordarme</span>
+                    </label>
+                    <a href="#" class="text-sm text-blue-600 hover:text-blue-800 hover:underline transition">¿Olvidaste tu contraseña?</a>
+                </div>
+                
+                <!-- Botón Login -->
+                <button type="submit" 
+                        class="w-full bg-gradient-to-r from-blue-600 to-purple-600 text-white font-bold py-3 px-4 rounded-lg hover:from-blue-700 hover:to-purple-700 transform hover:scale-105 transition duration-200 shadow-lg">
+                    <i class="fas fa-sign-in-alt mr-2"></i>
+                    Iniciar Sesión
+                </button>
+                
+                <!-- Separador -->
+                <div class="relative my-8">
+                    <div class="absolute inset-0 flex items-center">
+                        <div class="w-full border-t border-gray-300"></div>
+                    </div>
+                    <div class="relative flex justify-center text-sm">
+                        <span class="px-4 bg-white text-gray-500">O continúa con</span>
+                    </div>
+                </div>
+                
+                <!-- Botones sociales -->
+                <div class="grid grid-cols-2 gap-4 mb-6">
+                    <button type="button" class="flex items-center justify-center gap-2 px-4 py-2 border border-gray-300 rounded-lg hover:bg-gray-50 transition">
+                        <i class="fab fa-google text-red-500"></i>
+                        <span class="text-sm">Google</span>
+                    </button>
+                    <button type="button" class="flex items-center justify-center gap-2 px-4 py-2 border border-gray-300 rounded-lg hover:bg-gray-50 transition">
+                        <i class="fab fa-github text-gray-800"></i>
+                        <span class="text-sm">GitHub</span>
+                    </button>
+                </div>
+                
+                <!-- Link a registro -->
+                <p class="text-center text-sm text-gray-600">
+                    ¿No tienes una cuenta? 
+                    <a href="#" class="text-blue-600 hover:text-blue-800 font-semibold hover:underline">Regístrate aquí</a>
+                </p>
+            </form>
+        </div>
+    </div>
+    
+    <!-- Pequeña nota de demo -->
+    <div class="fixed bottom-4 left-0 right-0 text-center text-white text-sm opacity-75">
+        Demo de Login con Tailwind CSS
+    </div>
+    
 </body>
 </html>
